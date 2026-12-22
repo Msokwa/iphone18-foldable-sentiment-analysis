@@ -6,7 +6,7 @@ An end-to-end sentiment analysis pipeline analyzing **171 YouTube comments** (Se
 ## Live Dashboard
 - **Tableau Public:** [View Interactive Dashboard](https://public.tableau.com/views/Book2_17979355966870/iPhone18FoldableYouTubeCommentSentiment_?:language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link)
 
-![Dashboard Preview](outputs/dashboard.png)
+
 
 ## Tech Stack
 - **Data Cleaning & Scoring:** Python (standard library), VADER Sentiment
