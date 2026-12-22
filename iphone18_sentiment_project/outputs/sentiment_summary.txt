@@ -1,0 +1,6 @@
+Total comments: 171
+Mean VADER compound: 0.1364
+Counts by sentiment:
+  positive: 64
+  neutral: 76
+  negative: 31
